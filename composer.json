@@ -1,6 +1,6 @@
 {
     "name": "boxtwentytwo/module-cloudflare-turnstile",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Adds Cloudflare Turnstile support to Magento 2",
     "type": "magento2-module",
     "authors": [
